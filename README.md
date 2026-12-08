@@ -105,7 +105,7 @@ O espaço da tabela é `O(nW)`. A complexidade é pseudo-polinomial porque depen
 
 ## Vídeo
 
-Link para a apresentação: pendente.
+[Clique aqui para assistir à apresentação](https://www.youtube.com/watch?v=Q9QArhcTuAI)
 
 ## Instalação
 
